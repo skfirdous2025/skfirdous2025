@@ -1,14 +1,22 @@
 # Hi, I'm Firdous 👋
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Software+Engineer;MERN+Stack+Developer;Web+Application+Developer" alt="Typing SVG" />
-</a>
+<p align="left">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1200&color=58A6FF&vCenter=true&width=650&lines=Full-Stack+Developer;Software+Engineer;MERN+Stack+Developer;Web+Application+Developer"
+    alt="Typing animation"
+  />
+</p>
 
-I'm a passionate web developer focused on building **modern, responsive, and scalable web applications** using the MERN stack.
+<p>
+  I build <strong>modern, responsive, and scalable web applications</strong>
+  with a focus on clean architecture, intuitive user experiences, and
+  reliable backend systems.
+</p>
 
-Currently, I'm strengthening my skills in **React, Node.js, Express.js, MongoDB, REST APIs, authentication, and full-stack application development**.
-
----
+<p>
+  <strong>Currently working with:</strong>
+  React.js · Node.js · Express.js · MongoDB · REST APIs 
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -32,40 +40,6 @@ Currently, I'm strengthening my skills in **React, Node.js, Express.js, MongoDB,
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
----
-
-## 📌 Featured Project
-
-### 🛍️ MERN E-Commerce / Watch Store
-
-A full-stack e-commerce application built with the MERN stack.
-
-**Features include:**
-
-- 🔐 User authentication & authorization
-- 👤 User profile & dashboard
-- 🛒 Shopping cart
-- 🔎 Product search
-- 🎯 Product filtering
-- 📄 Pagination
-- 🧑‍💼 Admin dashboard
-- 📦 Product & category management
-- 🚫 User ban/unban functionality
-- 🔑 Password management
-- ☁️ Cloudinary image uploads
-- 🔄 JWT access & refresh token authentication
-- 📱 Responsive UI
-
-> 🚧 Currently improving and expanding the project.
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
