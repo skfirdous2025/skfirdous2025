@@ -2,7 +2,7 @@
 
 <p align="left">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1200&color=58A6FF&vCenter=true&width=650&lines=Full-Stack+Developer;Software+Engineer;MERN+Stack+Developer;Web+Application+Developer"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1200&color=58A6FF&vCenter=true&width=650&lines=Full-Stack+Developer;Software+Engineer;MERN+Stack+Developer;Web+Application+Developer;Problem+Solver"
     alt="Typing animation"
   />
 </p>
